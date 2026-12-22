@@ -6,7 +6,7 @@ affected:
 resolved: false
 resolvedWhen: 2026-12-22T13:30:00+01:00
 section: issue
-severity: notice
+severity: disrupted
 ---
 
 Copr builds seem to be failing with `Importing SRPM into Dist Git failed.`.
